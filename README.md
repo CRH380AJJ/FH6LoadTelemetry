@@ -2,6 +2,9 @@
 
 ETS2 Volvo FH6 Load view telemetry plugin. Works with the FH6 Volvo Dashboard mod v0.3 or newer.
 
+Dashboard mod on Steam Workshop: [Volvo FH6 Dashboard](https://steamcommunity.com/sharedfiles/filedetails/?id=3865714614)  
+Required DLC: Volvo FH Series 6.
+
 ## Download
 
 - [FH6LoadTelemetry.dll](https://github.com/CRH380AJJ/FH6LoadTelemetry/releases/latest/download/FH6LoadTelemetry.dll)
@@ -43,6 +46,9 @@ The plugin reads the game's truck suspension and weight data and writes the axle
   ```
 
 ## 中文
+
+Dashboard mod 的 Steam 创意工坊页面：[Volvo FH6 Dashboard](https://steamcommunity.com/sharedfiles/filedetails/?id=3865714614)  
+需要 Volvo FH Series 6 DLC。
 
 ### 功能
 
