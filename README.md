@@ -8,7 +8,7 @@ Required DLC: Volvo FH Series 6.
 ## Download
 
 - [FH6LoadTelemetry.dll](https://github.com/CRH380AJJ/FH6LoadTelemetry/releases/latest/download/FH6LoadTelemetry.dll)
-- [FH6LoadTelemetry_v0.3.zip](https://github.com/CRH380AJJ/FH6LoadTelemetry/releases/latest/download/FH6LoadTelemetry_v0.3.zip)
+- [FH6LoadTelemetry_v0.3.1.zip](https://github.com/CRH380AJJ/FH6LoadTelemetry/releases/latest/download/FH6LoadTelemetry_v0.3.1.zip)
 
 ## English
 
@@ -87,6 +87,12 @@ Dashboard mod 的 Steam 创意工坊页面：[Volvo FH6 Dashboard](https://steam
   Documents\Euro Truck Simulator 2\FH6LoadTelemetry\
   ```
 
+### 版本
+
+- v0.3.1：修复退出游戏时插件卸载崩溃、可能导致 Steam 卡在“正在停止”的问题；退出前停止并等待后台线程、销毁设置窗口，并注销全部 SCS 事件和通道回调。
+- v0.3：Load 页轴重、总重和货物重量遥测插件。
+
 ## Version
 
+- v0.3.1: Fixed the DLL-unload crash during game exit that could leave Steam stuck on "Stopping"; worker threads are now stopped and joined, settings windows are destroyed, and all SCS event/channel callbacks are unregistered before unload.
 - v0.3: Load view axle, total weight, and cargo weight telemetry plugin
