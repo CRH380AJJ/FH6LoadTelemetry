@@ -1,6 +1,6 @@
 # FH6LoadTelemetry
 
-ETS2 Volvo FH6 Load view telemetry plugin. Works with the FH6 Volvo Dashboard mod v0.3 or newer.
+ETS2 Volvo FH6 Load view telemetry plugin. Works with the Volvo FH6 拟真仪表盘 mod v0.1 or newer.
 
 Dashboard mod on Steam Workshop: [Volvo FH6 Dashboard](https://steamcommunity.com/sharedfiles/filedetails/?id=3865714614)  
 Required DLC: Volvo FH Series 6.
@@ -34,7 +34,7 @@ It also drives the dashboard's ACC / driver-assist indicators: front-vehicle ico
 
 - Windows x64
 - Euro Truck Simulator 2 1.62.*
-- FH6 Volvo Dashboard mod v0.3 or newer
+- Volvo FH6 拟真仪表盘 mod v0.1 or newer
 
 ### Notes
 
@@ -74,7 +74,7 @@ Dashboard mod 的 Steam 创意工坊页面：[Volvo FH6 Dashboard](https://steam
 
 - Windows x64
 - Euro Truck Simulator 2 1.62.*
-- 已安装 FH6 Volvo 仪表盘 mod v0.3 或更新版本
+- 已安装 Volvo FH6 拟真仪表盘 mod v0.1 或更新版本
 
 ### 注意
 
