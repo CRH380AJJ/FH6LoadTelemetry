@@ -16,6 +16,8 @@ Required DLC: Volvo FH Series 6.
 
 The plugin reads the game's truck suspension and weight data and writes the axle loads, total weight, actual weight, and cargo weight to the dashboard's Load view. It covers 4x2 and 6x4 tractors with 3-axle trailers; 6x2 is not included.
 
+It also drives the dashboard's ACC / driver-assist indicators: front-vehicle icon, emergency braking warning, lane-keeping status, and lane-departure warning.
+
 ### Installation
 
 1. Exit the game.
@@ -53,6 +55,8 @@ Dashboard mod 的 Steam 创意工坊页面：[Volvo FH6 Dashboard](https://steam
 ### 功能
 
 插件读取游戏里的车辆悬挂/重量数据，并把 Load 页需要的轴重、总重、实际重量和货物重量写入仪表。覆盖 4×2/6×4 牵引车配三轴挂车，暂不包含 6×2。
+
+同时驱动仪表上的 ACC / 驾驶辅助提示：前车图标、紧急制动预警、车道保持状态和车道偏离提醒。
 
 ### 安装
 
