@@ -8,7 +8,7 @@ Required DLC: Volvo FH Series 6.
 ## Download
 
 - [FH6LoadTelemetry.dll](https://github.com/CRH380AJJ/FH6LoadTelemetry/releases/latest/download/FH6LoadTelemetry.dll)
-- [FH6LoadTelemetry_v0.1.0.zip](https://github.com/CRH380AJJ/FH6LoadTelemetry/releases/latest/download/FH6LoadTelemetry_v0.1.0.zip)
+- [FH6LoadTelemetry_v0.3.4.zip](https://github.com/CRH380AJJ/FH6LoadTelemetry/releases/latest/download/FH6LoadTelemetry_v0.3.4.zip)
 
 ## English
 
@@ -93,10 +93,12 @@ Dashboard mod 的 Steam 创意工坊页面：[Volvo FH6 Dashboard](https://steam
 
 ### 版本
 
-- v0.1.0：公开版本号统一为 0.1 线。包含遥测/Load 页、ACC/驾驶辅助提示、退出崩溃修复、启动时自动更新检测，以及自动跟随 Windows 显示语言的设置窗口和按键设置窗口。
-- 早期 GitHub 构建曾使用 0.3.x 编号（v0.3.3、v0.3.2、v0.3.1、v0.3）；这些功能已全部包含在 v0.1.0 中。
+- v0.3.4：恢复 0.3 版本线并保留旧版本的自动更新链；包含设置窗口/按键窗口中英双语、启动时自动更新检测、退出崩溃修复和 Load 页遥测。
+- v0.1.0：短期的 0.1 版本号重置，已被 v0.3.4 取代；功能相同。
+- 更早的 v0.3.3、v0.3.2、v0.3.1、v0.3 构建仍可在 Releases 中查看。
 
 ## Version
 
-- v0.1.0: Public version numbering is now aligned to the 0.1 line. Includes the Load view telemetry, ACC/driver-assist indicators, the exit-crash fix, automatic update detection, and the settings and key-binding windows that follow the Windows display language (Chinese/English).
-- Earlier GitHub builds used 0.3.x numbers (v0.3.3, v0.3.2, v0.3.1, v0.3); all functionality is included in v0.1.0.
+- v0.3.4: Restores the 0.3 version line and keeps the automatic update chain for older builds; includes the bilingual (Chinese/English) settings and key-binding windows, automatic update detection, the exit-crash fix, and Load view telemetry.
+- v0.1.0: A short-lived 0.1 renumbering, superseded by v0.3.4 with the same functionality.
+- Older v0.3.3, v0.3.2, v0.3.1 and v0.3 builds remain available under Releases.
