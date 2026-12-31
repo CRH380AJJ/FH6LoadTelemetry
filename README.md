@@ -8,7 +8,7 @@ Required DLC: Volvo FH Series 6.
 ## Download
 
 - [FH6LoadTelemetry.dll](https://github.com/CRH380AJJ/FH6LoadTelemetry/releases/latest/download/FH6LoadTelemetry.dll)
-- [FH6LoadTelemetry_v0.3.5.zip](https://github.com/CRH380AJJ/FH6LoadTelemetry/releases/latest/download/FH6LoadTelemetry_v0.3.5.zip)
+- [FH6LoadTelemetry_v0.3.6.zip](https://github.com/CRH380AJJ/FH6LoadTelemetry/releases/latest/download/FH6LoadTelemetry_v0.3.6.zip)
 
 ## English
 
@@ -95,6 +95,7 @@ Dashboard mod 的 Steam 创意工坊页面：[Volvo FH6 Dashboard](https://steam
 
 ### 版本
 
+- v0.3.6：修复前车速度预测不显示的问题；轮询线程在两次游戏帧之间读到空 latch 时不再提前清空目标速度采样历史，只有前车距离消失超过 600ms 才重置。
 - v0.3.5：修复同时安装 Realistic Scania Smart Dash 插件时前车检测不工作的问题；通过链到已有的 AHEAD 前车距离 hook 捕获距离，没有其他插件时安装自己的 hook；仪表 mod 文件没有改动。
 - v0.3.4：恢复 0.3 版本线并保留旧版本的自动更新链；包含设置窗口/按键窗口中英双语、启动时自动更新检测、退出崩溃修复和 Load 页遥测。
 - v0.1.0：短期的 0.1 版本号重置，已被 v0.3.4 取代；功能相同。
@@ -102,6 +103,7 @@ Dashboard mod 的 Steam 创意工坊页面：[Volvo FH6 Dashboard](https://steam
 
 ## Version
 
+- v0.3.6: Fixes target-vehicle speed prediction not updating. Empty polls between game frames no longer clear the target-speed sample history while the front gap is still fresh; the history is reset only after the gap has been gone for more than 600 ms.
 - v0.3.5: Fixes front-vehicle detection when Realistic Scania Smart Dash is installed by chaining onto the existing AHEAD gap hook and reading a latched gap; installs its own AHEAD hook when no other plugin has patched it. No dashboard-mod files changed.
 - v0.3.4: Restores the 0.3 version line and keeps the automatic update chain for older builds; includes the bilingual (Chinese/English) settings and key-binding windows, automatic update detection, the exit-crash fix, and Load view telemetry.
 - v0.1.0: A short-lived 0.1 renumbering, superseded by v0.3.4 with the same functionality.
